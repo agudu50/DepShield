@@ -222,10 +222,11 @@
 @keyframes hb-blink { 50% { opacity: 0.25; } }
 
 .hb-hero-title {
+  max-width: 920px;
   margin: 28px auto 24px;
   font-family: var(--hb-serif);
   font-weight: 750;
-  font-size: clamp(2.7rem, 7.4vw, 6.6rem);
+  font-size: clamp(2.35rem, 5.2vw, 4.8rem);
   line-height: 0.98;
   letter-spacing: -0.025em;
   color: var(--ss-text);
