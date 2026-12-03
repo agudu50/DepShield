@@ -413,7 +413,7 @@
 }
 .hbw-skeleton { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 240px; color: var(--ss-muted); }
 .hbw-pitch { display: grid; gap: 16px; align-content: start; }
-.hbw-title { margin: 0; font-family: var(--hb-serif); font-weight: 400; font-size: clamp(2.2rem, 3.6vw, 3.2rem); line-height: 1.02; letter-spacing: -0.02em; }
+.hbw-title { margin: 0; font-family: var(--hb-serif); font-weight: 750; font-size: clamp(2.2rem, 3.6vw, 3.2rem); line-height: 1.02; letter-spacing: -0.02em; }
 .hbw-title em { color: var(--ss-faint); }
 .hbw-lede { margin: 0; max-width: 480px; color: var(--ss-muted); line-height: 1.6; }
 .hbw-features { list-style: none; margin: 4px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; }
@@ -515,7 +515,7 @@
 .hbw-tabs button.active { color: var(--hb-paper); }
 .hbw-tabs button:focus-visible { outline: 2px solid var(--ss-text); outline-offset: 2px; border-radius: 999px; }
 .hbw-form { display: grid; gap: 14px; margin-top: 18px; animation: hbd-rise 0.45s var(--ss-spring) both; }
-.hbw-form-title { margin: 0 0 2px; font-family: var(--hb-serif); font-weight: 400; font-size: 1.7rem; letter-spacing: -0.01em; }
+.hbw-form-title { margin: 0 0 2px; font-family: var(--hb-serif); font-weight: 680; font-size: 1.7rem; letter-spacing: -0.01em; }
 .hbw-field { display: grid; gap: 6px; font-size: 0.8rem; font-weight: 600; color: var(--ss-muted); }
 .hbw-field input,
 .hbw-input-wrap {
@@ -557,7 +557,7 @@
   background: var(--ss-bg);
   padding: 18px;
 }
-.hb-dash .workspace-form h4 { font-family: var(--hb-serif); font-weight: 400; font-size: 1.4rem; letter-spacing: -0.01em; margin: 0 0 4px; }
+.hb-dash .workspace-form h4 { font-family: var(--hb-serif); font-weight: 650; font-size: 1.4rem; letter-spacing: -0.01em; margin: 0 0 4px; }
 .hb-dash .workspace-user { color: var(--ss-muted); }
 .hb-dash .text-button { color: var(--ss-text); text-decoration: underline; text-underline-offset: 3px; }
 .hb-dash .scan-error { color: var(--ss-danger); }

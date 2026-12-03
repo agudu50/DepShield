@@ -13,13 +13,13 @@
   --ss-border: #222222;
   --ss-border-strong: #333333;
   --ss-text: #f3f2ee;
-  --ss-muted: #a3a3a3;
-  --ss-faint: #6f6f6f;
+  --ss-muted: #b1b1ad;
+  --ss-faint: #858581;
   --ss-accent: #f3f2ee;
   --hb-ink: #f3f2ee;
   --hb-paper: #0a0a0a;
   --hb-shadow: rgba(0, 0, 0, 0.85);
-  --hb-serif: 'Instrument Serif', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --hb-serif: 'Inter', 'Aptos', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --hb-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --ss-spring: cubic-bezier(0.16, 1, 0.3, 1);
   background-color: var(--ss-bg);
@@ -35,7 +35,7 @@
   --ss-border-strong: #cfcbc2;
   --ss-text: #121212;
   --ss-muted: #55524c;
-  --ss-faint: #86827a;
+  --ss-faint: #77736d;
   --ss-accent: #121212;
   --hb-ink: #121212;
   --hb-paper: #f6f5f1;
@@ -44,6 +44,71 @@
 }
 
 /* ── Shared type ─────────────────────────────────────────────── */
+.app-shell,
+.sw-root {
+  font-family: 'Inter', 'Aptos', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.app-shell h1,
+.app-shell h2,
+.app-shell h3,
+.app-shell h4,
+.app-shell h5,
+.app-shell h6,
+.sw-root h1,
+.sw-root h2,
+.sw-root h3,
+.sw-root h4,
+.sw-root h5,
+.sw-root h6 {
+  color: var(--ss-text);
+  font-family: 'Inter', 'Aptos', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-style: normal;
+}
+
+.app-shell h1,
+.sw-root h1 { font-weight: 750; }
+.app-shell h2,
+.sw-root h2 { font-weight: 720; }
+.app-shell h3,
+.sw-root h3 { font-weight: 680; }
+.app-shell h4,
+.sw-root h4 { font-weight: 650; }
+.app-shell h5,
+.app-shell h6,
+.sw-root h5,
+.sw-root h6 { font-weight: 620; }
+
+.app-shell p,
+.sw-root p {
+  font-weight: 400;
+}
+
+.app-shell strong,
+.sw-root strong {
+  font-weight: 650;
+  color: var(--ss-text);
+}
+
+.app-shell [class*="muted"],
+.app-shell [class*="subtitle"],
+.app-shell [class*="description"],
+.app-shell [class*="hint"],
+.app-shell [class*="note"],
+.sw-root [class*="muted"],
+.sw-root [class*="subtitle"],
+.sw-root [class*="description"],
+.sw-root [class*="hint"],
+.sw-root [class*="note"] {
+  font-weight: 400;
+}
+
+.app-shell em,
+.sw-root em {
+  font-style: normal;
+  font-weight: inherit;
+}
+
 .hb-kicker {
   display: inline-flex;
   align-items: center;
@@ -55,7 +120,7 @@
   color: var(--ss-faint);
 }
 .hb-kicker-n { color: var(--ss-text); }
-.hb-root em { font-style: italic; }
+.hb-root em { font-style: normal; }
 .sw-root.hb-root .sw-section-title {
   font-family: var(--hb-serif);
   font-weight: 400;
@@ -159,7 +224,7 @@
 .hb-hero-title {
   margin: 28px auto 24px;
   font-family: var(--hb-serif);
-  font-weight: 400;
+  font-weight: 750;
   font-size: clamp(2.7rem, 7.4vw, 6.6rem);
   line-height: 0.98;
   letter-spacing: -0.025em;
@@ -400,7 +465,7 @@
 .hb-section-title {
   margin: 0;
   font-family: var(--hb-serif);
-  font-weight: 400;
+  font-weight: 750;
   font-size: clamp(2.4rem, 5.4vw, 4.6rem);
   line-height: 1.02;
   letter-spacing: -0.02em;
@@ -421,7 +486,7 @@
 .hb-feature-title {
   margin: 0;
   font-family: var(--hb-serif);
-  font-weight: 400;
+  font-weight: 680;
   font-size: clamp(2rem, 3.6vw, 3.3rem);
   line-height: 1.04;
   letter-spacing: -0.015em;
@@ -574,7 +639,7 @@
 .hb-cta-title {
   margin: 0;
   font-family: var(--hb-serif);
-  font-weight: 400;
+  font-weight: 750;
   font-size: clamp(2.8rem, 6.4vw, 5.6rem);
   line-height: 0.98;
   letter-spacing: -0.025em;
@@ -795,7 +860,7 @@
   100% { transform: perspective(300px) rotateY(360deg); }
 }
 .ss-modal-ring { display: none; }
-.ss-modal-title { margin: 0 0 8px; font-family: var(--hb-serif, Georgia, serif); font-size: 2rem; font-weight: 400; letter-spacing: -0.01em; }
+.ss-modal-title { margin: 0 0 8px; font-family: var(--hb-serif, Georgia, serif); font-size: 2rem; font-weight: 680; letter-spacing: -0.01em; }
 .ss-modal-sub { margin: 0 auto 20px; max-width: 360px; font-size: 0.92rem; line-height: 1.55; color: var(--ss-muted); }
 .ss-modal-steps {
   list-style: none;
